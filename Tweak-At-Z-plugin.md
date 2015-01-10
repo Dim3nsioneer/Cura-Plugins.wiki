@@ -2,8 +2,8 @@
 
 ## Authors
 
-Current author: Dim3nsioneer
-Previous authors: smorloc, ricardoga
+* Current author: Dim3nsioneer
+* Previous authors: smorloc, ricardoga
 
 ## Versions
 
