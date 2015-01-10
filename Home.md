@@ -6,4 +6,4 @@ Currently, 3 Cura plugins are maintained by Dim3nsioneer:
 
 * [Tweak At Z](https://github.com/Dim3nsioneer/Cura-Plugins/wiki/Tweak-At-Z-plugin)
 * [Retract While Combing](https://github.com/Dim3nsioneer/Cura-Plugins/wiki/Retract-While-Combing-plugin)
-* Select Extruder
+* [Select Extruder](https://github.com/Dim3nsioneer/Cura-Plugins/wiki/Select-Extruder-plugin)
