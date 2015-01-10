@@ -1,0 +1,18 @@
+# Tweak At Z
+
+### Authors
+
+Current author: Dim3nsioneer
+Previous authors: smorloc, ricardoga
+
+### Versions
+
+Current version: 
+3.2 (bundled with Cura since Cura 14.09, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/released/TweakAtZ.py))
+
+Previous versions:
+3.1.2 (bundled with Cura since Cura 14.06, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.1.2.py))
+3.1.1 (bundled with Cura since Cura 14.03, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.1.1.py))
+3.1   (bundled with Cura since Cura 14.02-RC1, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.1.py))
+3.0.1 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.0.1.py))
+3.0   (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.0.py))
