@@ -1,5 +1,3 @@
-# Tweak At Z
-
 ## Authors
 
 * Current author: Dim3nsioneer
