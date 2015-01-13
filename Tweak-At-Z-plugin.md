@@ -18,3 +18,6 @@
 * 3.1   (bundled with Cura since Cura 14.02-RC1, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.1.py))
 * 3.0.1 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.0.1.py))
 * 3.0   (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/TweakAtZ.3.0.py))
+
+### Documentation:
+[Documentation TweakAtZ 4.0](https://github.com/Dim3nsioneer/Cura-Plugins/blob/released/TweakAtZ_Documentation.pdf?raw=true)
