@@ -8,4 +8,5 @@
 * 15.02 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/released/RetractWhileCombing.py))
 
 ### Old versions:
-* 14.07 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/released/RetractCombing.py))
+* 14.07 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/RetractCombing14.07.py))
+* 14.01 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/RetractCombing14.01.py))
