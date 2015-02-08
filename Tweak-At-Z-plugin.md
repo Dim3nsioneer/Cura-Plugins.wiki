@@ -5,10 +5,6 @@
 
 ## Versions
 
-### Development version:
-
-* 3.99-RC2 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/development/TweakAtZ_V3.99-RC2.py))
-
 ### Current stable version: 
 * 4.0.1 (will be bundled with Cura >15.01, download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/released/TweakAtZ.py))
 
