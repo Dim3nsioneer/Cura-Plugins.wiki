@@ -10,3 +10,6 @@
 ### Old versions:
 * 14.07 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/RetractCombing14.07.py))
 * 14.01 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/RetractCombing14.01.py))
+
+### Documentation
+[Documentation RetractWhileCombing](https://github.com/Dim3nsioneer/Cura-Plugins/blob/released/RetractWhileCombing_Documentation.pdf?raw=true)
