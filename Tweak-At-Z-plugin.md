@@ -20,3 +20,6 @@
 
 ### Documentation:
 [Documentation TweakAtZ 4.0](https://github.com/Dim3nsioneer/Cura-Plugins/blob/released/TweakAtZ_Documentation.pdf?raw=true)
+
+### Note:
+This plugin works only with legacy Cura (up to Cura 15.04).
