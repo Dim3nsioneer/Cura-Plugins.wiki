@@ -5,7 +5,7 @@
 ## Versions
 
 ### Current stable version: 
-* 15.06.1 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/released/RetractWhileCombing.py))
+* 15.06.1 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/legacy/RetractWhileCombing.py))
 
 ### Old versions:
 * 15.06 (download [here](https://github.com/Dim3nsioneer/Cura-Plugins/raw/OldVersions/RetractCombing15.06.py))
