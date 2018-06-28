@@ -15,3 +15,6 @@
 
 ### Documentation
 [Documentation RetractWhileCombing](https://github.com/Dim3nsioneer/Cura-Plugins/blob/legacy/RetractWhileCombing_Documentation.pdf?raw=true)
+
+### Implementation into Cura
+The functionality of this plugin was implemented into Cura 3.4 (option _Max comb distance with no retract_).
